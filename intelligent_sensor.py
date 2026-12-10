@@ -20,7 +20,7 @@ def update_moving_average(window, new_reading, window_size=3):
 # Function 2: Classify sensor distance
 def classify_distance(distance_cm):
 
-    if distance_cm <= 60:
+    if distance_cm <= 30:
         return "STOP"
 
     elif distance_cm <= 50:
