@@ -19,8 +19,12 @@ def update_moving_average(window, new_reading, window_size=3):
 
 # Function 2: Classify sensor distance
 def classify_distance(distance_cm):
+    
+
 
     if distance_cm <= 30:
+
+        print("!!! WARNING: OBSTACLE DETECTED !!!")
         return "STOP"
 
     elif distance_cm <= 50:
@@ -28,7 +32,6 @@ def classify_distance(distance_cm):
 
     else:
         return "MOVE"
-
 
 # Function 3: Validate sensor reading
 def parse_distance(raw_value):
